@@ -1,0 +1,11 @@
+services:
+  gocache:
+    build: .
+    ports:
+      - "6380:6380"
+    volumes:
+      - gocache-data:/data
+    restart: unless-stopped
+
+volumes:
+  gocache-data:

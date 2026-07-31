@@ -1,0 +1,8 @@
+.git
+.gitignore
+*.out
+*.rdb
+*.aof
+*.log
+LICENSE
+readme.md

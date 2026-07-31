@@ -98,6 +98,28 @@ go build -o gocache .
 go test ./...
 ```
 
+### Docker
+
+```bash
+# build and run in foreground
+docker compose up --build
+
+# run in background
+docker compose up --build -d
+
+# stop
+docker compose down
+```
+
+Or build the image manually:
+
+```bash
+docker build -t gocache .
+docker run -d -p 6380:6380 --name gocache gocache
+```
+
+Connect with `redis-cli -p 6380`.
+
 ## Usage
 
 ### Starting the Server
